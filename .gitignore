@@ -1,0 +1,6 @@
+# Cartella cache generata da Godot
+.godot/
+
+# File di sistema macOS
+.DS_Store
+__MACOSX/
